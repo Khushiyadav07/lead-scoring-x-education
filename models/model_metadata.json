@@ -1,0 +1,44 @@
+{
+  "model_type": "LogisticRegression pipeline with SelectFromModel",
+  "features": [
+    "TotalVisits",
+    "Total Time Spent on Website",
+    "Page Views Per Visit",
+    "Lead Origin",
+    "Lead Source",
+    "Do Not Email",
+    "Last Activity",
+    "Specialization",
+    "What is your current occupation"
+  ],
+  "optimal_cutoff": 0.4980921087407667,
+  "roc_auc": 0.8598942672891279,
+  "classification_report": {
+    "0": {
+      "precision": 0.8596819457436857,
+      "recall": 0.8089788732394366,
+      "f1-score": 0.8335600907029479,
+      "support": 1136.0
+    },
+    "1": {
+      "precision": 0.7214377406931964,
+      "recall": 0.7893258426966292,
+      "f1-score": 0.7538564721663313,
+      "support": 712.0
+    },
+    "accuracy": 0.8014069264069265,
+    "macro avg": {
+      "precision": 0.7905598432184411,
+      "recall": 0.7991523579680329,
+      "f1-score": 0.7937082814346397,
+      "support": 1848.0
+    },
+    "weighted avg": {
+      "precision": 0.8064190269147093,
+      "recall": 0.8014069264069265,
+      "f1-score": 0.8028517701412212,
+      "support": 1848.0
+    }
+  },
+  "random_state": 42
+}
