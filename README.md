@@ -5,7 +5,7 @@ An end-to-end Machine Learning application that predicts the likelihood of lead 
 ## 🔗 Live Demo
 
 **Live Application:**  
-https://lead-scoring-x-education-beu5iqq5ubsrmi48heuzu.streamlit.app/
+https://lead-scoring-x-education-beu5iqq5ubsrimj48heuzu.streamlit.app/
 
 **Backend API:**  
 https://lead-scoring-x-education.onrender.com
